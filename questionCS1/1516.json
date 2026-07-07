@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "1",
+        "sampleOutput": "Move disk 1 from rod A to rod C"
+    },
+    "problemName": "汉诺塔（选做）",
+    "problemDesc": "汉诺塔（Tower of Hanoi），又称河内塔，是一个源于印度古老传说的益智玩具。大梵天创造世界的时候做了三根金刚石柱子，在一根柱子上从下往上按照大小顺序摞着64片黄金圆盘。大梵天命令婆罗门把圆盘从下面开始按大小顺序重新摆放在另一根柱子上。并且规定，在小圆盘上不能放大圆盘，在三根柱子之间一次只能移动一个圆盘。\n现有一个简易汉诺塔，共有n个圆盘以及A,B,C三个杆，请你编写程序将A杆上的圆盘转移到C杆上",
+    "inputDesc": "一个正整数n，代表塔的层数",
+    "outputDesc": "输出多行，表示汉诺塔的移动过程，格式为\"Move disk x from rod y1 to rod y2\"，意为将第x个盘从y1杆转移到y2杆，其中，x取值范围为1-n，最上面的圆盘为disk 1；y1和y2表示杆的名称，取值为'A', 'B', 'C'",
+    "problemId": "1516"
+}

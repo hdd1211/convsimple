@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "5\n1\n2\n3\n4\n5",
+        "sampleOutput": "1\n2\nFizz\n4\nBuzz"
+    },
+    "problemName": "FizzBuzz",
+    "problemDesc": "我们会给你一串正整数，你的任务是：如果一个数只能被 3 整除，输出 Fizz；如果只能被 5 整除，输出 Buzz；如果能同时被5和3整除，则输出 FizzBuzz，如果不属于上述的任何一种情况，输出这个数字本身。",
+    "inputDesc": "输入包含(n+1)行。\n第一行为一个正整数n，为接下来正整数的数量；\n接下来n行是需要处理的n个正整数。",
+    "outputDesc": "输出包含n行，为n个正整数按顺序处理得到的结果。",
+    "problemId": "1334"
+}

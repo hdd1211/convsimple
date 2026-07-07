@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "1",
+        "sampleOutput": "1"
+    },
+    "problemName": "阶乘",
+    "problemDesc": "小z同学最近学了阶乘，但是他觉得阶乘的计算太麻烦了，请你写一个程序帮她计算。",
+    "inputDesc": "一个正整数n，表示要计算n的阶乘。",
+    "outputDesc": "一个正整数，输出阶乘计算的结果",
+    "problemId": "1514"
+}

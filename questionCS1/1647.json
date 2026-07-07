@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "deposit Alice 100\nwithdraw Alice 50\nwithdraw Alice 40\nwithdraw Alice 30\ndeposit Alice -100\nwithdraw Cindy 10\nwithdraw Ellen -1",
+        "sampleOutput": "Successfully deposited 100 to Alice: balance 100\nSuccessfully withdrawn 50 from Alice: balance 50\nSuccessfully withdrawn 40 from Alice: balance 10\nInsufficient funds for Alice: 30 required, 10 left\nIllegal transaction amount: -100\nInsufficient funds for Cindy: 10 required, 0 left\nIllegal transaction amount: -1"
+    },
+    "problemName": "实验任务5-6：银行lite（选做）",
+    "problemDesc": "小计毕业后去了家银行，他发现可以用字典高效地管理数据，记录不同客户的账户余额，开发了一个简易交易系统。\n【本题不计入实验成绩，建议在4月24日之前完成】",
+    "inputDesc": "若干行操作，以空行结尾，格式如下：\ndeposit 客户名 金额：向客户名为客户名的账户中存金额数量的钱；\nwithdraw 客户名 金额：从客户名为客户名的账户中取金额数量的钱；\n注：客户名均为连续字符串，金额均为整数。第一次出现某客户名时，默认该账户中余额为0。",
+    "outputDesc": "对于每种操作，都要输出一行。（注：所有客户名、金额之类均表示实际内容）\n若该操作的金额 <= 0，输出一行Illegal transaction amount: 金额；\n否则，若取钱时某客户余额不足，输出一行Insufficient funds for 客户名: 金额 required, 余额 left；\n其余情况执行交易：\ndeposit 客户名 金额：输出一行Successfully deposited 金额 to 客户名: balance 余额；\nwithdraw 客户名 金额：输出一行Successfully withdrawn 金额 from 客户名: balance 余额。\n\n注：输出时标点后面有一个空格，由于输出较复杂，建议同学们直接复制题目里的字符串。调试过程中，如果出现客户名和金额正确但是平台WA，请仔细检查文字、标点和空格。",
+    "problemId": "1647"
+}

@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "my_list=[1,2,3,4,5]",
+        "sampleOutput": "sum(my_list)\n15.00"
+    },
+    "problemName": "列表求和器",
+    "problemDesc": "实现一个简易的列表求和器，获得输入列表，输出其求和的语句，以及列表中所有元素（实数）的和。",
+    "inputDesc": "一行，内容为python定义列表的方式。列表元素为实数，本行中内容没有空格，可以不需要考虑空格问题",
+    "outputDesc": "两行，第一行输出sum语句，第二行输出其和的值，结果保留两位小数",
+    "problemId": "1770"
+}

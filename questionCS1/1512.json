@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "00010010",
+        "sampleOutput": "AB"
+    },
+    "problemName": "解密",
+    "problemDesc": "Liuwei哥在课堂上睡着了，不幸的是被老师发现了。作为惩罚，老师给出编码字典{ 'A'：0001，'B'：0010，'C'：0011，'D'：0000，'E'：0100，'F'：1111，'G'：0101，'H'：1001}和一串密文，要求liuwei哥求出密文所对应的原文，并且对于不存在原文的密文，输出“Not Found!”。",
+    "inputDesc": "输入数据仅一行，为密文。保证输入仅由0、1组成，且位数是4的倍数。",
+    "outputDesc": "输出数据包含一行，为密文所对应的原文或“Not Found!”。",
+    "problemId": "1512"
+}

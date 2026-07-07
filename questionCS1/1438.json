@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "0 1 0",
+        "sampleOutput": "True"
+    },
+    "problemName": "智能灯光控制",
+    "problemDesc": "假设你正在为一个智能家居系统设计一个智能灯控制模块。这个模块需要根据以下条件自动开启或关闭房间的灯光。\n1.\t如果当前是晚上（is_night）并且屋内没有人（is_people_inside为False），则不开灯。\n2.\t如果是晚上并且屋内有人，或者是白天（is_day）并且屋内很暗（is_dark_inside），则需要开灯。\n3.\t在所有其他情况下，不需要开灯。",
+    "inputDesc": "输入共一行。包括三个为1或0的整数，代表布尔值，以空格分隔，依次为：白天或晚上（1或0），屋内是否有人（1或0），屋内是否较暗（1或0）。",
+    "outputDesc": "灯的状态，灯开启输出True，否则输出False。",
+    "problemId": "1438"
+}

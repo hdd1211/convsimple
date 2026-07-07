@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": null,
+        "sampleOutput": null
+    },
+    "problemName": "课堂练习3：圆的面积",
+    "problemDesc": "课堂上，老师留了一道作业。题目是根据给定的直径计算出对应圆的面积大小。你的学长太笨了不会算，你可以帮帮他么？\n注意：圆周率取3.14",
+    "inputDesc": "输入一行一个整数，表示所求圆的直径大小",
+    "outputDesc": "输出一行一个小数，保留至小数点后两位。",
+    "problemId": "1359"
+}

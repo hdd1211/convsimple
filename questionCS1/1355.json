@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "Lily",
+        "sampleOutput": "Lily happy birthday"
+    },
+    "problemName": "课堂练习1：生日快乐",
+    "problemDesc": "小派的好朋友要过生日了，小派想要写一个程序来祝她生日快乐，你可以帮帮她嘛？",
+    "inputDesc": "共一行，朋友的名字。",
+    "outputDesc": "共一行，一个字符串，\"xxx happy birthday\"。",
+    "problemId": "1355"
+}

@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: bigcodebench
+Version: 0.0.0
+Summary: "Evaluation package for BigCodeBench (Windows-compatible, OpenAI only)"
+Home-page: https://github.com/bigcode-project/bigcodebench
+License: Apache-2.0
+Platform: any
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.8
+Requires-Dist: appdirs>=1.4.4
+Requires-Dist: fire>=0.6.0
+Requires-Dist: multipledispatch>=0.6.0
+Requires-Dist: tempdir>=0.7.1
+Requires-Dist: termcolor>=2.0.0
+Requires-Dist: tqdm>=4.56.0
+Requires-Dist: tree-sitter
+Requires-Dist: tree-sitter-language-pack
+Requires-Dist: wget>=3.2
+Requires-Dist: datasets
+Requires-Dist: openai>=1.11.1
+Requires-Dist: numpy
+Requires-Dist: rich

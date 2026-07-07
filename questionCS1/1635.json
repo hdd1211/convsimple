@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "3\n33060101\nXiaoTian\n32060211\nXiaoYun\nSY2006022\nXiaoPeng\n2\nSY2006022\nBY2006022",
+        "sampleOutput": "XiaoPeng\nNot Found!"
+    },
+    "problemName": "课堂练习4：学生信息",
+    "problemDesc": "每个学生都有一个学号和姓名。请你编写一个程序，输入n个学生的学号和姓名，记录下来，再输入k个学号进行查询，对于每个学号，如果在查询中则输出对应学生姓名，否则输出错误信息“Not Found!”",
+    "inputDesc": "输入包含2n+k+2行：\n第一行为一个整数n，表示学生数量；\n接下来2n行，为n个学生的信息，每两行依次为一个学生的学号和姓名，学号由大小写字母和数字组成，姓名由大小写字母、数字、空格、下划线组成；\n接下来一行，为一个整数k，表示待查询的学号个数；\n接下来k行，为查询的k个学号，保证由大小写字母和数字组成。",
+    "outputDesc": "输出包含k行，每行包含一个字符串，对每个查询，分别输出对应学生姓名或“Not Found!” ",
+    "problemId": "1635"
+}

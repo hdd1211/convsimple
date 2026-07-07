@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "3\nI have a dream\nbut I don not know how to achieve it\nso it is always a dream",
+        "sampleOutput": "2\na\ndream\ni\nit"
+    },
+    "problemName": "复习题4",
+    "problemDesc": "小叶听说莎士比亚的总词汇量在15000个至21000个之间，在佩服之余，她也想要知道自己的词汇量如何。小叶认为，对常用词汇的掌握相对来说更为重要，因此她想请你帮她统计一下，她平时最常使用的词汇是哪些。",
+    "inputDesc": "第一行一个正整数n，表示输入的行数。\n\n接下来n行，每行一个字符串，只包含空格和大小写字母，多个单词（不区分大小写）之间用空格分割。",
+    "outputDesc": "第一行一个正整数，表示出现最多次单词的次数。\n\n接下来若干行字符串，表示出现最多次的单词。如果出现最多次的单词不止一个，则需要根据单词的字典序（'a'<'ab'<'b'）逐行输出。请注意，输出的单词必须全为小写字母（即使输入中为大写）。",
+    "problemId": "1641"
+}

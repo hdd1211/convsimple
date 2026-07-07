@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "1",
+        "sampleOutput": "1 happy birthday"
+    },
+    "problemName": "本题为测试",
+    "problemDesc": "happy birthday",
+    "inputDesc": "22",
+    "outputDesc": null,
+    "problemId": "1369"
+}

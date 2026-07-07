@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "big\nBigday,reallybigbigday,Sooooobig",
+        "sampleOutput": "Big day,really big big day,Sooooo big"
+    },
+    "problemName": "丢失的空格",
+    "problemDesc": "小计同学家里的熊孩子把他辛辛苦苦写的英文文章的空格都弄没了……能帮忙拯救他一下么？\n给定一个英文单词和一个句子，你能写一个程序，帮他将出现在这个句子中的这个单词前后添加空格并输出吗？要求：\n【OJ屏幕真的写不下，详见实验指导书】",
+    "inputDesc": "第一行是一个英文单词，第二行是一个英文句子（句子的结尾是字母不是标点）。",
+    "outputDesc": "输出分词后的英文句子。",
+    "problemId": "1704"
+}

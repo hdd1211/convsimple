@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "3\nhello\nhell\nhi",
+        "sampleOutput": "6"
+    },
+    "problemName": "练习任务 6-14 前缀单词【困难】",
+    "problemDesc": "一组单词是安全的，当且仅当不存在一个单词是另一个单词的前缀，这样才能保证数据不容易被误解。现在你手上有一个只包含小写字母的单词集合 S，你需要计算它有多少个子集是安全的，输出安全子集的个数。\n注意空集永远是安全的。",
+    "inputDesc": "共N+1行。\n第1行一个整数N，表示单词数量。\n第2~(N+1)行，每行一个单词。",
+    "outputDesc": "共1行，一个整数。",
+    "problemId": "1701"
+}

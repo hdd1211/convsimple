@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "Cheese cake",
+        "sampleOutput": "50"
+    },
+    "problemName": "复习题1",
+    "problemDesc": "寒假里，小明喜欢上了烘培，但刚刚接触烘焙的他总掌握不好烘焙时间，做出的黑暗料理惨不忍睹。所以他想编写一个程序，根据要做的食物类型自动输出要在烤箱里烤的时间：Chocolate cake : 40；Cheese cake : 50；Egg tart : 30；Puff : 25；Cookies : 35",
+    "inputDesc": "一行字符串，为准备烘焙的种类。",
+    "outputDesc": "一行一个整数，为烘焙所需要的时间。",
+    "problemId": "1638"
+}

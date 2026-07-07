@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "5\n2",
+        "sampleOutput": "3"
+    },
+    "problemName": "王多鱼打零工",
+    "problemDesc": "王多鱼现在有n个半成品待加工，他为了尽快完成加工任务，决定每天加工剩余半成品数量的一半（请向下取整），请问他用多少天可以将未加工的半成品数目减少到m以下？",
+    "inputDesc": "两行整数，第一行表示n，第二行表示m（初始半成品数目不为0）",
+    "outputDesc": "一行，一个整数，表示天数",
+    "problemId": "1599"
+}

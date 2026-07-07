@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "2\nLi\n123\nYang\n666\n2\nLi 123\nZhao 231",
+        "sampleOutput": "Success\nFail"
+    },
+    "problemName": "课堂练习1：登录系统（列表完成）",
+    "problemDesc": "现有一个登录系统，给定系统中所有用户的账号（唯一）和密码。当多个用户登录时，你需要判断用户输入的账号密码是否正确。若登录成功，则输出“Success”，否则输出“Fail”。",
+    "inputDesc": "第1行整数n，表示系统中用户的数量；\n接下来2n行，每2行分别输入已注册用户的账号和密码，保证账号和密码中无空格；\n下一行输入整数m，代表要登录的用户数；\n接下来m行，每行输入账号和密码，以空格分隔。",
+    "outputDesc": "输出m行，每行为“Success”或“Fail”。",
+    "problemId": "1632"
+}

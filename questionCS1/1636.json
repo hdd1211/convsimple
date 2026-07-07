@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "1 AK B",
+        "sampleOutput": "Bethel, Bristol Bay"
+    },
+    "problemName": "课堂练习5：地理数据库",
+    "problemDesc": "表中每一行对应一个列表元素，以字典类型存储，每个字典包含三个元素，其键（key）分别为：\n州名（'name'）\n缩写（'abbreviation'）\n郡（'counties'）",
+    "inputDesc": "一行输入，包括一个字符'1'，一个州的名称或缩写，以及一个字母，之间用空格分隔",
+    "outputDesc": "按字符序排序输出该州包含的所有首字母为该字母的郡的名称（用英文逗号加一个空格分隔）",
+    "problemId": "1636"
+}

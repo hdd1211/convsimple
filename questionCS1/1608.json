@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "6\norange\napple\nyellowflower\nwatermelon\napple\nbanana\nyellowflower",
+        "sampleOutput": "orange\napple\nwatermelon\napple\nbanana"
+    },
+    "problemName": "除掉入侵植物",
+    "problemDesc": "洛得岛上长了很多珍稀植物，作为管理全岛的Ph.D，你需要在巡视过程中为自己的岛除掉外来入侵植物。",
+    "inputDesc": "第一行一个整数n，代表巡视过程中观察到的珍稀植物的数量\n接下来n行，每一行是一个英文字符串，代表巡视中看到的植物名字，备注：每种植物数量不定，有可能会被多次观察到\n第n+2行是一个英文字符串，代表了入侵植物的名字，且每次巡视都会遇到入侵植物（入侵植物的名字会出现在之前的n行中）",
+    "outputDesc": "多行，每行一个英文字符串，按照输入的顺序，输出每一株珍稀植物的名字。",
+    "problemId": "1608"
+}

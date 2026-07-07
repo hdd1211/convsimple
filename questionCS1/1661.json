@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "ABACDDCABADAD",
+        "sampleOutput": "DAD"
+    },
+    "problemName": "对对碰",
+    "problemDesc": "新班级团建，大家事先已被分成了四个组，A、B、C、D。主持人会逐个按照提前准备好的随机序sequence叫n位同学在讲台排队。排队规则为：如果即将进入队伍的同学与队尾同学是同一个小组，那么他们就可以逃离这个社恐队伍；否则就要加入队伍，完成一些小游戏，比如出现在题目中被狠狠地print；如果超级幸运，所有的人都得到了救赎（即队伍为空），那么将会由全场唯一的E人——主持人表演。【详见实验指导书】",
+    "inputDesc": "共一行，为一个字符串sequence，代表要排队的n位同学各自的分组。",
+    "outputDesc": "共一行，为一个字符串，代表最终需要表演的人各自所属的分组。",
+    "problemId": "1661"
+}

@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "5\nA001 Apple MacBook Pro\nA002 Dell XPS\nB001 Lenovo ThinkPad\nC001 Asus ROG\nD001 Huawei MateBook\n9\ninsert A001\ninsert A001\ninsert aksudfhbvkdlsi\ndelete A001\ndelete A001\ndelete aisnhvoisrgn\ninsert B001\ninsert A001\nselect",
+        "sampleOutput": "Successfully added A001\nA001 has already been added\nUnknown Product ID: aksudfhbvkdlsi\nSuccessfully removed A001\nA001 has not been added yet\nUnknown Product ID: aisnhvoisrgn\nSuccessfully added B001\nSuccessfully added A001\nApple MacBook Pro\nLenovo ThinkPad"
+    },
+    "problemName": "购物车系统",
+    "problemDesc": "学了字典之后，小计同学发现可以用字典高效地管理数据，想开发一个迷你“购物车系统”，支持商品的增、删、查。\n备注：此题如不使用字典存储总商品表会被判超时（TLE），最多只能获得80%的分。",
+    "inputDesc": "首先是一个整数n，代表可买的商品总数。\n接下来的n行，每行先是一个连续的字符串（保证唯一），表示商品编码，之后是一个空格，该行剩下的部分表示商品名称。至此应该建立好【总商品表】了。\n然后是一个整数m，代表操作总数。\n接下来的m行，每行格式及含义如下：\ninsert 商品编码    代表向【购物车】中加入一件编码为 商品编码 的商品；\ndelete 商品编码   代表从【购物车】中删除一件编码为 商品编码 的商品；\nselect                  代表按字符序输出【购物车】中所有商品的名称。",
+    "outputDesc": "对于每种操作，输出如下：（注：所有 商品编码 之类均表示实际内容，所有字符均为英文半角，所有冒号后面均有一个空格，建议直接从系统中复制需输出的字符串）\n\n对于 insert 商品编码 的操作：\n如果 商品编码 不能在【总商品表】中查到，输出一行：\nUnknown Product ID: 商品编码\n如果 商品编码 能在【购物车】里查到，输出一行：\n商品编码 has already been added\n其余情况则为成功添加，按含义修改【购物车】，并输出一行：\nSuccessfully added 商品编码\n\n对于 delete 商品编码 的操作：\n如果 商品编码 不能在【总商品表】中查到，输出一行：\nUnknown Product ID: 商品编码\n如果 商品编码 不能在【购物车】里查到，输出一行：\n商品编码 has not been added yet\n其余情况则为成功移除，按含义修改【购物车】，输出一行：\nSuccessfully removed 商品编码\n\n对于 select 的操作：\n如果【购物车】为空，则输出一行：\nNo product has been added\n如果【购物车】不为空，则按（纸质字典的）字符序输出若干行，每行为所买商品的名称。",
+    "problemId": "1710"
+}

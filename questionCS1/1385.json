@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "2\n-1\n-2",
+        "sampleOutput": "-1"
+    },
+    "problemName": "课堂练习6：求平均（填空）",
+    "problemDesc": "对于一组数据，平均数是数据的代表，能够度量数据，并作为决策的根据。\n现在给定n个整数（保证n>0），请求出它们的平均数（结果直接取整）。",
+    "inputDesc": "共n+1行。\n第一行为整数个数n，后n行，每行一个整数。",
+    "outputDesc": "一行，一个整数，为n个整数的平均数。",
+    "problemId": "1385"
+}

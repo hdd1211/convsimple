@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "Marvolo\nMarvolo\npyy\npyy\npyy\npyy\nzjh\nMarvolo\nMarvolo\nzjh\nMarvolo\npyy",
+        "sampleOutput": "Marvolo"
+    },
+    "problemName": "谁先满分",
+    "problemDesc": "在计算思维课上回答老师的问题会有加分奖励。每个人回答一次问题可以加1分，封顶5分。Marvolo在上课的时候统计了回答问题的同学的名单，现在他想知道，哪一位同学最先拿到5分呢？因为他还要忙着去写课后作业和小组大作业，所以他找到了擅长Python的你，希望你帮忙解决这个问题。",
+    "inputDesc": "不定行输入，每一行一个字符串，表示回答问题的同学的名字。最后一个空行表示输入结束。",
+    "outputDesc": "输出最先拿到5分的同学的名字；如果没人拿到5分,则输出“NONE”。",
+    "problemId": "1755"
+}

@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "2\n3",
+        "sampleOutput": "He has read 105 chapters.\nHe hasn't start to write."
+    },
+    "problemName": "阅读与写作（10分）",
+    "problemDesc": "小钟同学喜欢看小说，他周一到周五每天下午看10章，晚上看25章，周六他会自己写两章小说，周日休息。假设从星期 x (1≤x≤7) 开始算起，经过了n天后，他看了多少章，写了多少章？",
+    "inputDesc": "两行整数，第一行为x，第二行为n。",
+    "outputDesc": "共两行：\n第一行，如果他还没开始阅读，则输出“He hasn't start to read.”，否则输出“He has read y chapters.”。（ y 为小钟看了多少章 ）\n第二行，如果他还没开始写作，则输出“He hasn't start to write.”，否则输出“He has written y chapters.”。 （ y 为小钟写了多少章 ）",
+    "problemId": "1683"
+}

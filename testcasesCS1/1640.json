@@ -1,0 +1,14 @@
+{
+    "problemId": "1640",
+    "problemName": "复习题3",
+    "out_1": "wage 100\nsupries 10\nwater -20\nvegetables -30\nmeat -75\n",
+    "in_4": "11\nScout 90\nScout 90\nScout 90\nScout 90\nScout 90\nScout 90\nScout 90\nScout 90\nScout 90\nScout 90\nScout 90",
+    "in_1": "5\nwater -20\nwage 100\nmeat -75\nvegetables -30\nsupries 10\n",
+    "in_3": "3\nfood -1\nwater -2\nha 1\n",
+    "out_5": "food 10\nwater -1\n",
+    "out_2": "morty 6464\njim 4324\nrick 2323\ntom 1599\nsam 462\njerry 233\n",
+    "out_3": "ha 1\nfood -1\nwater -2\n",
+    "out_4": "Scout 990\n",
+    "in_2": "10\nsam 231\njim 4324\ntom 533\ntom 533\nsam 231\ntom 533\njerry 233\nrick 2323\nmorty 3232\nmorty 3232\n",
+    "in_5": "5\nfood -20\nfood -30\nfood 60\nwater -10\nwater 9\n"
+}

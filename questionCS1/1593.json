@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "cdcbaaba",
+        "sampleOutput": "aaabbccd"
+    },
+    "problemName": "字符串排序",
+    "problemDesc": "现给定一个全小写字符串，请你将其按照字母表顺序输出。",
+    "inputDesc": "一行，一个全小写字符串。",
+    "outputDesc": "一行，一个排序后的字符串。",
+    "problemId": "1593"
+}

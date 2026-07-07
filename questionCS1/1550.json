@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "Hello World!2023",
+        "sampleOutput": "2 8 4 2"
+    },
+    "problemName": "字符分类计数器",
+    "problemDesc": "小明想要实现字符串中不同字符分类计数的功能，输入一个字符串，要求判断在这个字符串中各种字符各出现了多少次并输出。",
+    "inputDesc": "一个字符串。",
+    "outputDesc": "一行，四个整数，中间用空格分隔，分别代表大写字母、小写字母、数字、其他字符出现的次数。",
+    "problemId": "1550"
+}

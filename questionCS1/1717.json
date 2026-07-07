@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "a big black cat lived in the galaxy far far away\nthe cat lost its way\nCOUNT\nthe cat find its way\nCOUNT",
+        "sampleOutput": "NONE\ncat 3\nthe 3"
+    },
+    "problemName": "7-6（10分）",
+    "problemDesc": "小赫在写一篇英文论文，老师有个奇怪的要求，每个单词出现的次数不能超过一定数值。所以他想要在写的时候统计一下各个单词的出现次数，防止超过限制。每次他想要统计的时候，就会输入”COUNT”.\n此时程序需要输出出现次数大于等于三次的所有单词（区分大小写，即 the 和 The 不是一个单词，按照单词的字符序输出），如果没有则输出”NONE”。\n另外，小赫会不断地写新的内容，程序在计算时需要把所有内容里的单词都计算进去。",
+    "inputDesc": "若干行文本，如果这一行只有一个词”COUNT”则表示查询操作，其他情况都是小赫在写论文。最后一个空行（空字符）结尾。",
+    "outputDesc": "若干行，参见输出样例。当没有单词出现超过三次时，输出”NONE”；否则输出若干行，每行为一个出现超过三次的单词及其出现的次数，其间使用空格分隔，单词的输出顺序为字符排序.",
+    "problemId": "1717"
+}

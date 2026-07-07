@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "7.5\n2.5\n/",
+        "sampleOutput": "3.00"
+    },
+    "problemName": "计算器",
+    "problemDesc": "编写程序模拟简单计算器：从键盘输入两个数字和一个运算符，根据运算符（+、-、*、/）对这两个数字进行相应的数学运算，如果不是这4种运算符，则给出错误提醒。",
+    "inputDesc": "三行，前两行为两个实数，代表参与运算的数值，第三行为运算符",
+    "outputDesc": "如果输入的运算符不是+、-、*、/，输出\"Operator input error.\"\n如果输入的运算符为\"/\"，且除数为0，输出\"The divisor cannot be 0.\"\n其余情况均输出一个实数代表运算结果，保留两位小数。",
+    "problemId": "1536"
+}

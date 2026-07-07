@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "Hello World!",
+        "sampleOutput": "HYardllYard WYardrld!"
+    },
+    "problemName": "实验任务3-3：元音字符替换",
+    "problemDesc": "编写一个程序，这个程序能把输入的字符串进行处理，并输出替换了某些字符的字符串，规则如下：\n如果一个字符是元音字母，请将该字符替换为\"Yard\"。其中元音字母只包括小写的a, e, i, o, u。\n如果一个字符是辅音字母或非字母字符，则对该字符不执行任何操作，直接输出。",
+    "inputDesc": "一行，一个字符串。",
+    "outputDesc": "一行，一个处理后的字符串。",
+    "problemId": "1484"
+}

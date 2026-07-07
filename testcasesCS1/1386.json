@@ -1,0 +1,10 @@
+{
+    "problemId": "1386",
+    "problemName": "课堂练习5：密码验证提示",
+    "out_1": "success\n",
+    "in_1": "mima",
+    "in_3": "123456789",
+    "out_2": "wrong password\n",
+    "out_3": "wrong password\n",
+    "in_2": "mama"
+}

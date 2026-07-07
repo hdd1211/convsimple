@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "4",
+        "sampleOutput": "30"
+    },
+    "problemName": "课后复习：计算平方和",
+    "problemDesc": "计算从1到N，这N个自然数的平方和",
+    "inputDesc": "正整数N",
+    "outputDesc": "正整数，表示平方和",
+    "problemId": "1384"
+}

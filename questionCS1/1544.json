@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "5\n3",
+        "sampleOutput": "0.60\noval"
+    },
+    "problemName": "圆锥曲线",
+    "problemDesc": "高中数学中，我们学习过圆锥曲线的统一定义。平面内到一个定点F和一条定直线l的距离之比等于常数e的点的轨迹为圆锥曲线。当0&lte&lt1时，该曲线为椭圆。当e=1时，该曲线为抛物线。当e&gt1时，该曲线为双曲线。\n现已知一个圆锥曲线上的点到定点F的距离为c，到定直线l的距离为a，请计算常数e=c/a，并根据e判断该圆锥曲线的类型。若为椭圆，则输出“oval”；若为抛物线，则输出“para-curve”；若为双曲线，则输出“hyperbola”。",
+    "inputDesc": "两行，每行一个正实数，分别为a和c。",
+    "outputDesc": "两行，第一行为一个正实数e，结果保留两位小数。第二行为一个字符串，代表圆锥曲线的类型。",
+    "problemId": "1544"
+}

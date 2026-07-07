@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "C",
+        "sampleOutput": "do"
+    },
+    "problemName": "课堂练习2：哆来咪",
+    "problemDesc": "请编写一个程序，根据输入的字母名，输出对应的唱名",
+    "inputDesc": "一行，一个大写字母",
+    "outputDesc": "一行，字母对应的唱名",
+    "problemId": "1633"
+}

@@ -1,0 +1,21 @@
+# Heavy/slow dependencies - Install on demand
+# These packages are large and slow to install, can be skipped initially
+
+# --- Vision / Image Processing ---
+scikit-image>=0.18.0
+opencv-python-headless>=4.9.0
+pytesseract>=0.3.10
+wordcloud>=1.9.3
+
+# --- Scientific Computing / GIS ---
+scipy>=1.7.2
+shapely>=2.0.4
+geopandas>=0.13.2
+numba>=0.55.0
+librosa>=0.10.1
+soundfile>=0.12.1
+gensim>=4.3.2
+
+# --- Deep Learning (Largest, slowest) ---
+# tensorflow>=2.11.1
+# keras>=2.11.0

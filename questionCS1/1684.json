@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "4\n1 Shang\n2 Li\n3 Zhang\n4 Shang",
+        "sampleOutput": "Shang\n1 4"
+    },
+    "problemName": "到底是谁出的题？（10分）",
+    "problemDesc": "相信聪明的你已经发现了，助教团的每个大可爱出题时都有自己喜欢用的代号。让我们看看是哪个助教题出的最多吧！这个小助教都出了什么题呢？",
+    "inputDesc": "输入共 n+1 行： 第一行为整数 n，代表共 n 道题 接下来 n 行，每行为空格分隔的题号和出题人的姓名（姓名互不相同）。",
+    "outputDesc": "两行。第一行是出题最多的助教名（默认不会有出题次数同为最多次的助教）。第二行，所出的题号（空格分隔，按序号按从小到大的次序输出）。",
+    "problemId": "1684"
+}

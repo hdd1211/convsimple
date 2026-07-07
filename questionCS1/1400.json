@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "0.345",
+        "sampleOutput": "Yes\nlow elasticity"
+    },
+    "problemName": "课堂练习2：点弹性",
+    "problemDesc": "在线性需求曲线中，点弹性（Ed）的大小是衡量商品价格变动对于消费者需求影响程度的重要指标。需求的价格点弹性表示需求曲线上某一点上的需求量变动对于价格变动的反应程度。例如，消费者对于商品的需求弹性越大，当商品价格上涨一个单位时，消费者对于此商品需求量的减少越多。已知Ed是一个非负数且当Ed=0时叫做无弹性（no elasticity）；Ed=1时叫做单一弹性（unit elasticity）; Ed在0和1之间时叫做低弹性（low elasticity）；Ed>1时叫做高弹性（high elasticity）。请你设计一个程序判断输入的数是（Yes）否（No）为点弹性，如果是，判断属于哪种点弹性。",
+    "inputDesc": "一行，输入为一个实数。",
+    "outputDesc": "输出两行，\n第一行为“Yes”或“No”，表示输入的数是否为点弹性。\n若判断结果为“Yes”，第二行输出字符串，为点弹性的类型（no elasticity，unit elasticity，low elasticity，high elasticity）。",
+    "problemId": "1400"
+}

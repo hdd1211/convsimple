@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "goo(jd)ob",
+        "sampleOutput": "goodjob"
+    },
+    "problemName": "课后复习：翻转字符串",
+    "problemDesc": "今天 kiki 在 leetcode 上做题来练习 python，遇到了这样一个问题，有这样一个字符串，它的内部有一对括号，kiki 需要将括号里的字符串进行翻转而其他保持不变，你能帮帮她吗",
+    "inputDesc": "一个字符串",
+    "outputDesc": "一个翻转之后的字符串",
+    "problemId": "1476"
+}

@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "4\nadidas\nnike\nAdidas\nconverse\n4\nnike\nadidas\nConverse\nvans",
+        "sampleOutput": "2\n3 1\n4\n0"
+    },
+    "problemName": "作品编号（5分）",
+    "problemDesc": "JoJo是时装设计大师SJQ的助理。SJQ有很多时装作品，都放在一个超大的柜子里。JoJo曾经数过，柜子里一共有n套作品，每一套作品都标上了1到n中间的某个数字作为编号，编号各不相同，而且作品在柜子里都按照编号排好了。\n可是SJQ自己记不住编号，每次她都会说作品的名字然后让JoJo去柜子里找，这让JoJo很头疼。JoJo希望你帮他编一段程序来找出某件作品所对应的编号。",
+    "inputDesc": "第一行一个整数n，代表作品的件数；\n接下来n行，一行一个字符串。这n行中，第i行的字符串代表编号为i的作品的名字，不区分大小写。\n第n+2行是一个整数m，代表查询次数；\n接下来m行，一行一个字符串，代表SJQ想要找的作品的名字，不区分大小写。",
+    "outputDesc": "共m行，其中的第i行代表第i次查询所对应的作品的编号，若是有多件同名的作品，从大到小输出作品的编号，以一个空格分隔，若没有找到对应的作品，请输出一个0。",
+    "problemId": "1782"
+}

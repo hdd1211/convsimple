@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "beijing 1 100\nguangzhou 2 300\nguangzhou 2 200\nguangzhou 3 300\nguangzhou 4 300\nguangzhou 5 300\nguangzhou 6 300\nguangzhou 7 300\nguangzhou 8 300\nguangzhou 9 300\nguangzhou 10 300\nguangzhou 11 300\nguangzhou 12 300",
+        "sampleOutput": "beijing 100\nguangzhou 500\nguangzhou 300\nguangzhou 300\nguangzhou 300\nguangzhou 300\nguangzhou 300\nguangzhou 300\nguangzhou 300\nguangzhou 300\nguangzhou 300\nguangzhou 300\nguangzhou 3500"
+    },
+    "problemName": "7-7（5分）",
+    "problemDesc": "kiki在其他城市建立了加盟店来卖苹果。每当加盟店完成一笔订单后，kiki 都会收到一条信息，内容为加盟店所在的城市，完成订单的月份和订单的价值。kiki每过一个月就会统计一下当月每个城市的加盟店的总订单价值，然后在12个月过去之后，还会统计这一年内每个城市的加盟店的总订单价值。现在 kiki邀请你作为数据处理员帮助他进行统计，然后告诉他每个月的订单价值最高的城市，以及一年的订单价值最高（有且仅有一个）的城市。",
+    "inputDesc": "若干行，每一行为一条订单消息，包括城市名，订单月份和订单价值，最后以空行结束，订单消息按照时间顺序从1月到12月排序。",
+    "outputDesc": "共十三行，前十二行为每个月完成订单价值最高的城市和其当月完成的订单价值，第十三行为一年内完成订单价值最高的城市和其一年完成的订单价值。",
+    "problemId": "1715"
+}

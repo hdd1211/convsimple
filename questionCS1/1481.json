@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "twGrOfcerOmbncvDue",
+        "sampleOutput": "3\n5\n10\n16\nGOOD"
+    },
+    "problemName": "课后复习：Jarvis的bug",
+    "problemDesc": "Jarvis又出bug了！这次他说的话藏在一堆没有用的话里，但是你知道他说的什么，你需要提醒他从哪里把没有的话给删掉！\nJarvis如果想说”GOOD”，那么这段话的各个字符之间就会被插入一些胡乱出现的字符，于是Jarvis会说”twreGjurOfacerOmbncvDuyte”。好在，Jarvis想要说的话都是大写的英文字母（A-Z），那些胡乱出现的字符都是小写的英文字母（a-z）。\n你的任务就是把Jarvis想说的话提取出来，并告诉Jarvis这些大写单词都藏在什么地方。",
+    "inputDesc": "一行字符串，我们保证输入的字符串只有英文字母（A-Z和a-z）。",
+    "outputDesc": "前n行分别输出从左到右出现的大写字母在原字符串中的位置\n最后一行输出Jarvis想说的话，即所有大写字母合并后的字符串",
+    "problemId": "1481"
+}

@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": null,
+        "sampleOutput": null
+    },
+    "problemName": "课后复习：B站up主",
+    "problemDesc": "又是在家无所事事的一天，小叶打开了B站，看到了喜欢的up主又发了新视频。在视频的开头，up主说：“本次收藏达到十万就每周双更！”，小王看到现在已经有了一定数量的收藏，请计算还有多少收藏才能让up双更？",
+    "inputDesc": "一行，只有一个1~100000的整数",
+    "outputDesc": "一行一个整数，代表至少还要多少收藏才能让up双更",
+    "problemId": "1358"
+}

@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "abc-f-f",
+        "sampleOutput": "abcdeff"
+    },
+    "problemName": "字母还原",
+    "problemDesc": "小红做题的时候总是偷懒不把字母写全而是用缩写符号，例如将abcd缩写为a-d。现在需要你帮她还原回去。\n注意：a-b-d需要还原成abcd，a-a还原成aa。",
+    "inputDesc": "一行，一段字符，其中包括若干缩写符号，字母全都是小写。",
+    "outputDesc": "一行，把缩写符号恢复之后的文本。",
+    "problemId": "1671"
+}

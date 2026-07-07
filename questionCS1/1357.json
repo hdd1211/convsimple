@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": null,
+        "sampleOutput": null
+    },
+    "problemName": "课后复习：自动问答机（请参考第三周课件完成）",
+    "problemDesc": "按照输入输出要求，完成相应的程序设计及参考运行结果（题解见课件）。",
+    "inputDesc": "共四行，在每一行分别输入姓名、学号、年龄和身高。\n\n每行输入的提示如下，最后以空格结尾（冒号之后有一个空格）。\n\n\"Please enter your name: \"; \n\n\"Please enter your Student ID: \"; \n\n\"Please enter your age: \"; \n\n\"Please enter your height(m): \"",
+    "outputDesc": "共四行，详见样例；\n\n第一行，\"Are you really xxx ?\"；\n\n第二行，\"Today, xxx is x years old.\"；\n\n第三行，\"Ten years later xxx will be x years old.\"；\n\n第四行，\"xxx is x meters tall.\"，保留两位小数。",
+    "problemId": "1357"
+}

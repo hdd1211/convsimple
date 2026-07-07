@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "mima",
+        "sampleOutput": "success"
+    },
+    "problemName": "课堂练习5：密码验证提示",
+    "problemDesc": "读入一个字符串，存入password变量；\n如果password与“mima”一致，则输出 “success”；\n否则输出“wrong password”",
+    "inputDesc": "一行字符串",
+    "outputDesc": "如果输入字符串与“mima”一致，则输出 “success”；否则输出“wrong password”",
+    "problemId": "1386"
+}

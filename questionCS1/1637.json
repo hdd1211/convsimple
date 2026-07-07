@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "1 AK B",
+        "sampleOutput": "Bethel, Bristol Bay"
+    },
+    "problemName": "课堂练习6：地理数据库plus",
+    "problemDesc": "表中每一行对应一个列表元素，以字典类型存储，每个字典包含三个元素，其键（key）分别为：\n州名（'name'）\n缩写（'abbreviation'）\n郡（'counties'）",
+    "inputDesc": "一行输入，分为两种情况。操作1：包括一个字符'1'，一个州的名称或缩写，以及一个字母（空格分隔），与课堂练习3相同；操作2：包括一个字符 '2' 和一个郡名称（空格分隔）",
+    "outputDesc": "对于操作1，按字符序排序输出该州包含的所有首字母为该字母的郡的名称（与课堂练习3相同）；对于操作2，按字符序排序输出所有包含同名郡的州的缩写（英文逗号加空格分隔）",
+    "problemId": "1637"
+}

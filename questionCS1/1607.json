@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "Chinese software developer network",
+        "sampleOutput": "CSDN"
+    },
+    "problemName": "缩写提取器",
+    "problemDesc": "李华同学想要做一个缩写提取器，即给出一个机构或者事物的全称（单词之间以空格分隔），要提取出以每个单词首字母、转成大写、组合成缩写，请你帮助他完成这个任务。【请注意阅读实验指导书，或者样例下方的Hint提示】",
+    "inputDesc": "一个字符串，由若干个单词组成，每个单词之间用一个空格隔开。",
+    "outputDesc": "一个字符串，为输入字符串对应的缩写。",
+    "problemId": "1607"
+}

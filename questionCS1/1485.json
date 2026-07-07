@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "4\ntABC\nAcBc\naACb\nAbCd",
+        "sampleOutput": "Tabc\nACBC\naacb\nAbcd"
+    },
+    "problemName": "实验任务3-4：单词编辑",
+    "problemDesc": "我们通常遇到的单词共有三种形式：首字母大写且其他字母小写、全大写和全小写，请按照顺序依次处理并输出，详见实验指导书，请仔细阅读。",
+    "inputDesc": "共 n + 1 行。\n第 1 行输入正整数 n，代表要操作的单词总数；\n接下来 n 行，是输入的单词。",
+    "outputDesc": "输出共 n 行，为处理之后的单词。要求：输出的第一行为首字母大写（其他小写）、第\n二行为全大写，第三行为全小写，以此类推，详见输入输出样例。",
+    "problemId": "1485"
+}

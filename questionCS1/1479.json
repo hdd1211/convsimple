@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "20",
+        "sampleOutput": "Welcome back!\nAt your service!"
+    },
+    "problemName": "Javis_simple1.0",
+    "problemDesc": "在漫威系列电影中，最让人影响深刻的人工智能非钢铁侠的助手Jarvis莫属。Jarvis在《钢铁侠》第一次亮相时的台词便让我们觉得他不是一般的助手：“Good morning. It's 7 a.m. The weather ...”。而如今无论是苹果的Siri还是小米的“小爱同学”都没有办法像Jarvis那样智能。 但现在各大语音助手都已经支持自动化编程，所以你的第一个任务，就是让你自己的Jarvis拥有第一个功能：闹铃服务！（所谓有多少人工就有多少智能）；",
+    "inputDesc": "一个非负整数，你设定的一个闹钟时间的小时部分（24小时制，比如闹钟定在5：00到5:59，则输入5；闹钟定在6:00，则输入6）如果输入的数字大于等于24，则判断为输入不合法。",
+    "outputDesc": "所有输出都只输出\"\"内的部分，输出符号的都为英文符号。 1. 如果闹铃时间设置在6:00-10:59，输出\"Good morning!\" 2. 如果闹铃时间设置在13:00-15:59，输出\"Good afternoon!\" 3. 除以上两个时间段外，对于其他的合法的输入时间都输出\"Welcome back!\" 4. 对于不合法的输入，输出\"Failed to set the alarm!\" 5. 不论设置闹钟的时间合不合法，都需要在最后输出一句\"At your service!\"",
+    "problemId": "1479"
+}

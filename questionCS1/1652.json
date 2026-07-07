@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "5\nData Structures 2\nProperty Law 2\nAlgebra 3\nGame Theory 1\nAlgorithm 3\nComputer Networking\n2",
+        "sampleOutput": "Null\nAlgebra\nAlgorithm\nGame Theory"
+    },
+    "problemName": "实验任务5-5：选课管理",
+    "problemDesc": "小张大二选课的时候，选一系列课程。请你帮他编写一个小程序，要求：\n（1）请根据输入使用字典类型储存课程名称和相应的学分\n（2）检验某一门课（比如物权法）小张有没有选，如果选了，给出该门课的学分，否则输出“Null”。\n（3）小张选课太多力不从心，想退掉所有x学分的课，请问小张还保留了哪些课，以字符序输出（每行一个课程名称）【请注意看提示】",
+    "inputDesc": "第一行：共选了n门课；\n第二至n+1行：每门课的英文名称（其中可能含有空格），以及相应的学分（正整数，小于10），名称和学分之间以空格分隔；\n第n+2行：待查询的课程名称；\n第n+3行：一个正整数，代表想要退课的课程学分（正整数，小于10）。【请注意看提示】",
+    "outputDesc": "第一行，输出要查询的课程的学分，如果没有查到，则输出”Null”；\n第二行开始，每行一个课程名称，以字符序排序，代表所有保留的课程。【请注意看提示】",
+    "problemId": "1652"
+}

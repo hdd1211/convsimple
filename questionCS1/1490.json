@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "1a2B3c4dGoOd",
+        "sampleOutput": "1234\nacdod\nBGO"
+    },
+    "problemName": "实验任务3-5：字符分类器",
+    "problemDesc": "李华收到了一个字符串，他想将数字、小写字母和大写字母区分开，你可以帮帮他么？",
+    "inputDesc": "一行，一个长字符串，内容只有 0~9、a~z、A~Z，长度不长于 1000",
+    "outputDesc": "三行字符串，第一行为所有的数字，第二行为所有的小写字母，第三行为所有的大写字母。如果不存在，则输出空行。要求按照字符串中出现的先后顺序输出。",
+    "problemId": "1490"
+}

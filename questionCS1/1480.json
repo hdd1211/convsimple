@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "3600",
+        "sampleOutput": "01:00:00"
+    },
+    "problemName": "课后复习：格式化时间",
+    "problemDesc": "给定一个正整数，代表秒数，请你设计一个程序，将其按照 ”hh:mm:ss”(小时:分钟:秒) 的时间格式将其格式化输出。",
+    "inputDesc": "一行，一个正整数，代表秒数。（0 <=输入秒数<= 86399，即输出结果最大为23:59:59）",
+    "outputDesc": "一行，一个字符串，代表时间。",
+    "problemId": "1480"
+}

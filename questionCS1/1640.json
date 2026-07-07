@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "4\nfood -10\nwater -20\nwage 35\nfood -25",
+        "sampleOutput": "wage 35\nwater -20\nfood -35"
+    },
+    "problemName": "复习题3",
+    "problemDesc": "小明平时热衷于记手账，他把最近的收支情况在手账上记录下来。请你帮他设计一个程序，汇总一下各项收支情况。",
+    "inputDesc": "第一行为一个整数n，表示记录的条数。\n接下来n行，每行表示一条记录“类别 收支情况”，中间用空格隔开。其中收支情况是一个整数。",
+    "outputDesc": "每行每一类别及其对应的总收支“类别 总收支”，中间用空格隔开，按收支情况递减进行排序。其中总收支是一个整数。（保证不存在总收支相等的情况！）",
+    "problemId": "1640"
+}

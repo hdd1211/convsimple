@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "I go to school that day\nday that to school go I",
+        "sampleOutput": "day that school to go I\nWrong"
+    },
+    "problemName": "倒叙测谎",
+    "problemDesc": "热播电视剧《狂飙》中提到，警察在嫌疑人交代完犯罪事实之后，让他倒着说一遍，以鉴定其是否在说谎。有时候，警察同志工作劳累，可能判断力有所下降。所以，需要你帮助警察设计一个安心软件，根据输入的文本，输出倒叙的内容，并判断嫌疑人说的是否符合。【请注意阅读实验指导书，或者样例下方的Hint提示】",
+    "inputDesc": "两行字符串，分别表示嫌疑人说的正叙的内容和倒叙的内容。",
+    "outputDesc": "两行，第一行为一个字符串，表示正确的倒叙内容，第二行为一个字符串，“No problem”表示他没有说错，“Wrong”表示他说错了。",
+    "problemId": "1657"
+}

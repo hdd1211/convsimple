@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "a123ab123",
+        "sampleOutput": "a723ab123"
+    },
+    "problemName": "复习题5",
+    "problemDesc": "Bob和Alice约定了一种字母和数字混合的密码，规则是这样的：\n\n（1）  一个字母之后的下一位数字按照如下的方式转换:\n\n1,2,3对应7,8,9；\n4,5,6对应1,2,3；\n7,8,9对应4,5,6；\n0不变。\n\n（2）  连续两个或更多字母之后的下一位数字不变。\n\n给出一段密文，求出解码之后的结果。\n\n提示：可以通过isalpha()或isdigit()方法来判断字符c是否是字母或数字，用法：c.isalpha()，c.isdigit()。",
+    "inputDesc": "一行字符串，为解码之前的密文。输入串中只包含字母和数字。",
+    "outputDesc": "一行字符串，为解码之后的结果。",
+    "problemId": "1642"
+}

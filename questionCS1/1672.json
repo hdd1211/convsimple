@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "one big bad big bad has\ndel big\ninsert two before bad",
+        "sampleOutput": "one two bad two bad has"
+    },
+    "problemName": "文本编辑器",
+    "problemDesc": "请你写一个批量编辑文本的编辑器，首先输入一段文本，然后接受命令，并根据命令完成对应的操作。\n命令包括两种：\ndel xxx：删除某个单词xxx。（如果该单词多次出现需要全部删除）\ninsert xxx before zzz：在所有的单词zzz前插入单词xxx。",
+    "inputDesc": "第一行，一段文本，包括若干单词，每两个单词之间空格连接。所有字母均为小写，无需考虑大小写问题。\n之后若干行，每行一个命令。\n最后一行为空字符串！！！！表示结束输入！",
+    "outputDesc": "一行，编辑之后的文本。",
+    "problemId": "1672"
+}

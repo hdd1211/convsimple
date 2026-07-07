@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "08:12:43\n12:12:24",
+        "sampleOutput": "20:25:07"
+    },
+    "problemName": "课内练习4",
+    "problemDesc": "kiki同学对传统相声很感兴趣，每天都要听几段。假设他每天从上午某个时间开始听一定时间的相声（不涉及听到第二天的问题），请你帮他设计一个小程序，可以计算出他听完这几段相声的时刻。",
+    "inputDesc": "输入共两行\n第一行：输入开始听相声的时刻hh:mm:ss。\n第二行：输入听相声的时长hh:mm:ss。",
+    "outputDesc": "一行，输出听完相声的时刻hh:mm:ss，格式化输出方法详见Hint。",
+    "problemId": "1554"
+}

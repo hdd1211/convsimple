@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": null,
+        "sampleOutput": null
+    },
+    "problemName": "课后复习：海伦公式",
+    "problemDesc": "小红的数学老师今天教了他们如何使用海伦公式计算三角形面积。简单来说，若已知三角形三边长分别为a, b, c（a,b,c均为正实数），则三角形面积S可以如下计算：\n\nS=√(p(p-a)(p-b)(p-c)),其中p=（a+b+c） / 2, 为三角形的半周长\n\n公式很简单，但是计算很麻烦。请你帮小红编写一个python程序快速地计算海伦公式的答案。",
+    "inputDesc": "输入有三行，每一行包含一个正实数。\n\n三行分别对应三角形的三边长a,b,c。\n\n保证题目的输入的边长满足构成三角形的条件。",
+    "outputDesc": "输出一个正实数，表示该三角形的面积S。输出保留两位小数。",
+    "problemId": "1363"
+}

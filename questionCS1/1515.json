@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "2",
+        "sampleOutput": "1\n1\n2"
+    },
+    "problemName": "斐波那契",
+    "problemDesc": "斐波那契数列（Fibonacci sequence），又称黄金分割数列，因数学家莱昂纳多·斐波那契（Leonardo Fibonacci）以兔子繁殖为例子而引入，故又称“兔子数列”，其数值为：1、1、2、3、5、8、13、21、34......数列的前两项为1，从第3项开始 ，每一项都等于前两项之和。",
+    "inputDesc": "一个正整数n，表示要输出到斐波那契数列的第几项",
+    "outputDesc": "n+1行，每一行表示斐波那契数列第n项的值（从第0项开始）",
+    "problemId": "1515"
+}

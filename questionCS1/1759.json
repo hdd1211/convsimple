@@ -1,0 +1,11 @@
+{
+    "inputOutputSamples": {
+        "sampleInput": "120",
+        "sampleOutput": "21"
+    },
+    "problemName": "反转数字",
+    "problemDesc": "对于给定的一个整数n，把它各位数字反过来，组成一个新的数，称为反转数。反转数仍然要符合整数的基本形式，即除非给定的整数是0，否则反转数的最高位不为0。负数的反转数仍然为负数。",
+    "inputDesc": "一行，一个整数n。",
+    "outputDesc": "一行，为反转数。",
+    "problemId": "1759"
+}
